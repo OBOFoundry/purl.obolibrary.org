@@ -18,7 +18,7 @@ entries:
   replacement: https://github.com/komi786/cmeo/issues
 
 - prefix: /releases/
-  replacement: https://raw.githubusercontent.com/komi786/cmeo/v
+  replacement: https://github.com/komi786/cmeo/releases/tag/v2.0.0
 
 - prefix: /imports/
   replacement: https://raw.githubusercontent.com/komi786/cmeo/main/imports/

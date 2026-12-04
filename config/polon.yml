@@ -1,0 +1,37 @@
+idspace: POLON
+base_url: /obo/polon
+
+products:
+  - polon.owl: https://gitlab.com/bee-life/controlled-vocabulary/-/raw/V1.4/PolOn_V.1.4_owl-xml.owl
+
+term_browser: custom
+
+
+example_terms:
+  - POLON_23
+
+entries:
+  - exact: /homepage
+    replacement: https://gitlab.com/bee-life/controlled-vocabulary
+
+  - exact: /issues
+    replacement: https://gitlab.com/bee-life/controlled-vocabulary/-/work_items
+
+  - exact: /releases
+    replacement: https://gitlab.com/bee-life/controlled-vocabulary/-/releases
+
+  - exact: /colaborate
+    replacement: https://app.pollinatorhub.eu/vocabulary
+
+  - exact: /contribute
+    replacement: https://app.pollinatorhub.eu/pages/euph-on-process
+
+  - exact: /about
+    replacement: https://app.pollinatorhub.eu/ontology
+
+
+  - regex: ^/obo/POLON_(\d+)$
+    replacement: https://app.pollinatorhub.eu/vocabulary/classes/$1
+    tests:
+      - from: /POLON_23
+        to: https://app.pollinatorhub.eu/vocabulary/classes/23

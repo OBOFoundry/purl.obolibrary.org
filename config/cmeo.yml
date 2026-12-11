@@ -17,6 +17,9 @@ entries:
 - exact: /tracker
   replacement: https://github.com/komi786/cmeo/issues
 
+- exact: /releases/2026-11-04/cmeo.owl
+  replacement: https://raw.githubusercontent.com/komi786/cmeo/refs/tags/v2.0.0/cmeo.owl
+
 - prefix: /releases/
   replacement: https://raw.githubusercontent.com/komi786/cmeo/v
 

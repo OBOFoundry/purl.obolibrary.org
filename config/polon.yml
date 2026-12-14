@@ -28,10 +28,3 @@ entries:
 
   - exact: /about
     replacement: https://app.pollinatorhub.eu/ontology
-
-
-  - regex: ^/obo/POLON_(\d+)$
-    replacement: https://app.pollinatorhub.eu/vocabulary/classes/$1
-    tests:
-      - from: /POLON_23
-        to: https://app.pollinatorhub.eu/vocabulary/classes/23

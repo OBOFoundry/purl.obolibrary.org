@@ -202,6 +202,14 @@ entries:
   - from: /PECO_0007359
     to: https://browser.planteome.org/amigo/term/PECO:0007359
 
+  # Term redirect for POLON
+- regex: ^/obo/POLON_(\d+)$
+  replacement: https://app.pollinatorhub.eu/vocabulary/classes/$1
+  status: see other
+  tests:
+    - from: /POLON_23
+      to: https://app.pollinatorhub.eu/vocabulary/classes/23
+
 ### OBO Format Specification
 - exact: /oboformat/
   replacement: http://owlcollab.github.io/oboformat/doc/obo-syntax.html

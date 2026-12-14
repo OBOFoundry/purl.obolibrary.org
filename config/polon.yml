@@ -2,7 +2,7 @@ idspace: POLON
 base_url: /obo/polon
 
 products:
-  - polon.owl: https://gitlab.com/bee-life/controlled-vocabulary/-/raw/V1.4/PolOn_V.1.4_owl-xml.owl
+  - polon.owl: https://gitlab.com/bee-life/controlled-vocabulary/-/raw/V1.4/PolOn_V.1.4_rdf-xml.owl
 
 term_browser: custom
 

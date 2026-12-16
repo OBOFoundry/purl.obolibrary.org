@@ -4,8 +4,30 @@ idspace: MOP
 base_url: /obo/mop
 
 products:
-- mop.owl: https://raw.githubusercontent.com/rsc-ontology/rxno/refs/tags/pre-odk-release/mop.owl
-- mop.obo: https://raw.githubusercontent.com/rsc-ontology/rxno/refs/tags/pre-odk-release/mop.obo
+- mop.owl: https://github.com/rsc-ontology/mop/releases/latest/download/mop.owl
+- mop.obo: https://github.com/rsc-ontology/mop/releases/latest/download/mop.obo
+- mop.json: https://github.com/rsc-ontology/mop/releases/latest/download/mop.json
+
+entries:
+- exact: /mop-base.owl
+  replacement: https://github.com/rsc-ontology/mop/releases/latest/download/mop-base.owl
+- exact: /mop-base.obo
+  replacement: https://github.com/rsc-ontology/mop/releases/latest/download/mop-base.obo
+- exact: /mop-base.json
+  replacement: https://github.com/rsc-ontology/mop/releases/latest/download/mop-base.json
+- exact: /mop-full.owl
+  replacement: https://github.com/rsc-ontology/mop/releases/latest/download/mop-full.owl
+- exact: /mop-full.obo
+  replacement: https://github.com/rsc-ontology/mop/releases/latest/download/mop-full.obo
+- exact: /mop-full.json
+  replacement: https://github.com/rsc-ontology/mop/releases/latest/download/mop-full.json
+- prefix: /releases/
+  replacement: https://raw.githubusercontent.com/rsc-ontology/mop/v
+  tests:
+    - from: /releases/2026-10-26/mop.owl
+      to: https://raw.githubusercontent.com/rsc-ontology/mop/v2026-10-26/mop.owl
+- prefix: /tracker/
+  replacement: https://github.com/rsc-ontology/mop/issues
 
 term_browser: ols
 example_terms:

@@ -8,6 +8,10 @@ products:
 - mop.obo: https://github.com/rsc-ontology/mop/releases/latest/download/mop.obo
 - mop.json: https://github.com/rsc-ontology/mop/releases/latest/download/mop.json
 
+term_browser: ols
+example_terms:
+- MOP_0000000
+
 entries:
 - exact: /mop-base.owl
   replacement: https://github.com/rsc-ontology/mop/releases/latest/download/mop-base.owl
@@ -28,7 +32,3 @@ entries:
       to: https://raw.githubusercontent.com/rsc-ontology/mop/v2026-10-26/mop.owl
 - prefix: /tracker/
   replacement: https://github.com/rsc-ontology/mop/issues
-
-term_browser: ols
-example_terms:
-- MOP_0000000

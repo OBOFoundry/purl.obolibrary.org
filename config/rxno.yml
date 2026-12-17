@@ -8,6 +8,10 @@ products:
 - rxno.obo: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno.obo
 - rxno.json: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno.json
 
+term_browser: ols
+example_terms:
+- RXNO_0000000
+
 entries:
 - exact: /rxno-base.owl
   replacement: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno-base.owl
@@ -28,7 +32,3 @@ entries:
       to: https://raw.githubusercontent.com/rsc-ontology/rxno/v2026-10-26/rxno.owl
 - prefix: /tracker/
   replacement: https://github.com/rsc-ontology/rxno/issues
-
-term_browser: ols
-example_terms:
-- RXNO_0000000

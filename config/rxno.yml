@@ -4,9 +4,31 @@ idspace: RXNO
 base_url: /obo/rxno
 
 products:
-- rxno.owl: https://raw.githubusercontent.com/rsc-ontology/rxno/refs/tags/pre-odk-release/rxno.owl
-- rxno.obo: https://raw.githubusercontent.com/rsc-ontology/rxno/refs/tags/pre-odk-release/rxno.obo
+- rxno.owl: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno.owl
+- rxno.obo: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno.obo
+- rxno.json: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno.json
 
 term_browser: ols
 example_terms:
 - RXNO_0000000
+
+entries:
+- exact: /rxno-base.owl
+  replacement: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno-base.owl
+- exact: /rxno-base.obo
+  replacement: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno-base.obo
+- exact: /rxno-base.json
+  replacement: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno-base.json
+- exact: /rxno-full.owl
+  replacement: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno-full.owl
+- exact: /rxno-full.obo
+  replacement: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno-full.obo
+- exact: /rxno-full.json
+  replacement: https://github.com/rsc-ontology/rxno/releases/latest/download/rxno-full.json
+- prefix: /releases/
+  replacement: https://raw.githubusercontent.com/rsc-ontology/rxno/v
+  tests:
+    - from: /releases/2026-10-26/rxno.owl
+      to: https://raw.githubusercontent.com/rsc-ontology/rxno/v2026-10-26/rxno.owl
+- prefix: /tracker/
+  replacement: https://github.com/rsc-ontology/rxno/issues
